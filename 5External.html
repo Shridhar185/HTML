@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+<!--
+
+Tags for External Resources
+
+inline tags_______________________________________________________________________
+<img>          -    (inline) Embeds an image within text
+attributes: src, alt, width, height, title
+
+<a>            -    (inline) Defines a hyperlink
+attributes: href, target, rel, download, title
+
+<audio>        -    (inline) Embeds audio content
+attributes: src, controls, autoplay, loop, muted, preload
+
+<embed>        -    (inline) Embeds external content like PDF, multimedia
+attributes: src, type, width, height
+
+<iframe>       -    (inline-block) Embeds another HTML page inside a frame
+attributes: src, width, height, title, frameborder, allowfullscreen, loading
+
+
+
+
+Block-Level Tags________________________________________________________________________
+<video>        -    (block) Embeds a video player
+attributes: src, controls, autoplay, loop, muted, width, height, poster
+
+<object>       -    (block) Embeds external resources like media or HTML with fallback
+attributes: data, type, width, height, form, name
+
+<div>          -    (block) Generic container for grouping and styling elements
+attributes: (no specific attributes, commonly styled with class, id, style)
+
+link another files javascript and html ________________________________________________
+<script>       -    (inline, no visible content) Embeds or runs JavaScript
+attributes: src, type, async, defer, crossorigin
+
+<link>         -    (inline, placed in <head>) Links external resources like CSS
+attributes: href, rel, type, media, sizes
+
+
+
+
+Special Notes
+<source>: This tag is used only inside <video> and <audio> — it doesn’t render directly, so it's not considered inline or block visually.
+<script> and <link>: These don’t create visible content. While technically inline, they are only functional (not visual).
+
+-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- <img> — Embeds an image -->
+    <!-- 'src' is the image path, 'alt' is alternative text for screen readers or loading issues -->
+    <img src="image.jpg" alt="A beautiful landscape" width="300" />
+
+<br>
+
+    <!-- <video> — Embeds a video -->
+    <!-- 'controls' adds play, pause, volume buttons -->
+    <!-- autoplay, loop, muted: Optional playback controls. -->
+    <!-- Usually used with <source> for multiple formats. -->
+    <video width="150" height="100" controls>
+        <source src="movie.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+    </video>
+
+<br>
+
+    <!-- <audio> — Embeds audio -->
+    <!-- 'controls' allows playback options -->
+    <!-- autoplay, loop, muted: Optional attributes. -->
+    <audio controls>
+        <source src="audio.mp3" type="audio/mpeg" />
+        Your browser does not support the audio element.
+    </audio>
+
+<br>
+
+    <!-- <source> — Specifies multiple media sources -->
+    <!-- Used inside <video> or <audio> for format fallback -->
+    <video width="150" height="100" controls>
+        <source src="movie.mp4" type="video/mp4" />
+        <source src="movie.ogg" type="video/ogg" />
+        Your browser does not support the video tag.
+    </video>
+
+<br>
+
+    <!-- <a> — Defines a hyperlink -->
+    <!-- 'href' is the URL, 'target="_blank"' opens in new tab -->
+    <a href="https://www.google.com" target="_blank">Visit Google</a>
+    <!-- target types  -->
+
+<br>
+
+    <!-- <a download> — Forces file to be downloaded instead of opened -->
+    <a href="file.pdf" download>Download PDF</a>
+
+<br>
+
+    <!-- <embed> — Embeds external resources like PDFs or Flash (rarely used today) -->
+    <!-- Can display content like .pdf, .swf, etc. -->
+    <!-- Embeds external content like PDFs, multimedia files (e.g., Flash, videos), or other types of media directly into the webpage. It's a self-closing tag. -->
+    <embed src="sample.pdf" type="application/pdf" width="200" height="300" style="background-color: aqua;" />
+
+<br>
+
+    <!-- <object> — Embeds external files like PDFs or multimedia -->
+    <!-- Similar to <embed> but allows fallback content -->
+    <!-- fallback content: Used when you want to embed content but also provide alternative text or elements if embedding fails. -->
+    <object data="sample.pdf" type="application/pdf" width="600" height="400" style="background-color: aquamarine;">
+        PDF could not be loaded.
+    </object>
+
+<br>
+
+    <!-- <iframe> — Embeds another HTML page inside current page -->
+    <!-- Used to display external websites, maps, videos (like YouTube), or any other HTML content inside a framed section of your page. -->
+    <!-- Key Attributes:
+        src:                URL of the webpage to embed.
+        width, height:      Size of the iframe.
+        title:              Describes the content for accessibility.
+        frameborder:        Controls the border (deprecated in HTML5; use CSS instead).
+        allowfullscreen:    Enables fullscreen mode for videos.
+        loading:            Can be "lazy" to defer loading until needed. -->
+    <iframe src="https://www.example.com" width="500" height="200" title="Example Website"></iframe>
+
+<br>
+
+
+
+
+
+
+
+
+
+
+    <!-- <link> — Links external files like CSS or favicon (used inside <head>) -->
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+
+
+    <!-- <script> — Adds external or inline JavaScript -->
+    <!-- External script -->
+    <script src="script.js"></script>
+
+
+    <!-- Inline JavaScript -->
+    <script>
+        console.log("Hello from inline script!");
+    </script>
+
+
+
+</body>
+</html>
